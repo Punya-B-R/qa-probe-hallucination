@@ -116,4 +116,4 @@ python -m src.visualize
 ## Authors
 
 - **Punya B R**, Department of AI & ML, BMS Institute of Technology & Management, Bangalore
-- **Gaurav B R**, Atlantic Sapphire, Miami
+- **Gaurav B R**, Financial Data Engineer, Atlantic Sapphire, Miami
