@@ -1,7 +1,7 @@
 # QA-Probe: Quantization-Aware Hallucination Detection in Large Language Models
 
-**Authors:** *[To be completed]*  
-**Affiliation:** *[To be completed]*
+**Authors:** Punya B R, Gaurav B R  
+**Affiliations:** Department of AI & ML, BMS Institute of Technology & Management, Bangalore (Punya B R); Atlantic Sapphire, Miami (Gaurav B R)
 
 ---
 
