@@ -52,7 +52,7 @@ The improvement of QA-Probe over the 4-bit baseline is statistically significant
 ## Repository structure
 
 ```
-qa_probe/
+qa-probe-hallucination/
 ├── src/
 │   ├── data_loader.py        # Loads HaluEval (and TruthfulQA) from Hugging Face
 │   ├── signal_extractor.py   # Runs Phi-2 at 4-bit / 8-bit and extracts logit signals
@@ -63,6 +63,7 @@ qa_probe/
 │   ├── models/               # Trained probe (qa_probe.pkl) and scaler (scaler.pkl)
 │   ├── figures/              # Figures 1–6 from the paper
 │   └── paper_draft.md        # Draft of the paper
+├── LICENSE
 ├── requirements.txt
 └── README.md
 ```
@@ -82,7 +83,7 @@ Datasets and the Phi-2 model are downloaded automatically from Hugging Face on f
 
 ## Usage
 
-Run all commands from the project root (`qa_probe/`).
+Run all commands from the project root (`qa-probe-hallucination/`).
 
 **1. Extract signals (GPU, optional).** The extracted signals are already included in `outputs/signals/`, so this step is only needed to regenerate them.
 
@@ -117,3 +118,7 @@ python -m src.visualize
 
 - **Punya B R**, Department of AI & ML, BMS Institute of Technology & Management, Bangalore
 - **Gaurav B R**, Financial Data Engineer, Atlantic Sapphire, Miami
+
+## License
+
+This project is released under the [MIT License](LICENSE).
