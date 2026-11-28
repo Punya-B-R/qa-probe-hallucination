@@ -1,14 +1,16 @@
-transformers
-torch
-bitsandbytes
-datasets
-scikit-learn
-xgboost
-numpy
-pandas
-matplotlib
-seaborn
-tqdm
-accelerate
-scipy
-umap-learn
+# Exact versions used for the experiments in the paper.
+# torch was installed as the CUDA 12.4 build (torch==2.6.0+cu124); see README for install notes.
+torch==2.6.0
+transformers==5.7.0
+bitsandbytes==0.49.2
+accelerate==1.13.0
+datasets==4.8.5
+scikit-learn==1.8.0
+xgboost==3.2.0
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+matplotlib==3.10.9
+seaborn==0.13.2
+umap-learn==0.5.12
+tqdm==4.67.3
