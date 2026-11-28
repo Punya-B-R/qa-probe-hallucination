@@ -1,0 +1,14 @@
+transformers
+torch
+bitsandbytes
+datasets
+scikit-learn
+xgboost
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+accelerate
+scipy
+umap-learn
