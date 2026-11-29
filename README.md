@@ -7,9 +7,12 @@ QA-Probe is a research project focused on detecting hallucinations in quantized 
 
 ## Paper
 
-**Hallucination Detection in Weight-Quantized Large Language Models Using Cross-Precision Logit-Derived Confidence Residuals**
+**[Hallucination Detection in Weight-Quantized Large Language Models Using Cross-Precision Logit-Derived Confidence Residuals](https://ieeexplore.ieee.org/document/11716896)**
 Punya B R, Gaurav B R
 Presented at AIC 2026, where it received the Best Paper Award.
+
+Published in *2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC)*, pp. 561–566.
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11716896) · DOI: [10.1109/AIC70896.2026.11716896](https://doi.org/10.1109/AIC70896.2026.11716896)
 
 ## Motivation
 
